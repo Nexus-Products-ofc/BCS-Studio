@@ -419,12 +419,20 @@
       font-size: 0.9rem;
     }
 
-    footer a {
-      color: var(--muted);
-      text-decoration: none;
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 14px;
     }
 
-    footer a:hover { color: #fff; }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer a:hover { text-decoration: underline; }
 
     @media (max-width: 800px) {
       .hero h1 { font-size: 2.4rem; }
@@ -457,7 +465,7 @@
     <div class="hero-bg"></div>
     <div class="container">
       <div class="hero-content">
-        <div class="badge">PROFESSIONAL SOFTWARE</div>
+        <div class="badge">PROFESSIONAL SOFTWARE — V2.5</div>
         <h1>Precision Bend Control for Press Brakes</h1>
         <p>
           BCS Studio calculates the exact punch descent value for accurate sheet metal bending.
@@ -545,7 +553,7 @@
             <div class="app-input">90</div>
 
             <div class="app-result">
-              <div class="value">128.47 mm</div>
+              <div class="value">136.70 mm</div>
               <div class="label">SUGGESTED FINAL VALUE</div>
             </div>
           </div>
@@ -593,6 +601,10 @@
     <div class="container">
       <p>© 2026 Nexus Products. All rights reserved.</p>
       <p style="margin-top: 8px;">BCS Studio is proprietary software. No source code is distributed.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Nexus-Products-ofc/BCS-Studio/releases">Releases</a>
+        <a href="https://github.com/Nexus-Products-ofc/BCS-Studio/issues/new?labels=bug&title=%5BBUG%5D+">Report a Bug</a>
+      </div>
     </div>
   </footer>
 
