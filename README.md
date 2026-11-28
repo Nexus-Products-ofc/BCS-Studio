@@ -22,7 +22,7 @@ Executable files (.exe) will be available in the **Releases** section of this re
 
 ## Website
 
-Product website: [Coming soon via GitHub Pages]
+**Product website:** [https://nexus-products-ofc.github.io/BCS-Studio/](https://nexus-products-ofc.github.io/BCS-Studio/)
 
 ---
 
